@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+
+# Full product catalog (use products.sample.csv for demo)
+ai-service/products.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

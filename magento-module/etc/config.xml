@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <catalog>
+            <ai_semantic_search>
+                <enabled>1</enabled>
+                <api_url>http://127.0.0.1:8000</api_url>
+                <top_k>10</top_k>
+                <timeout>5</timeout>
+            </ai_semantic_search>
+        </catalog>
+    </default>
+</config>
